@@ -4,6 +4,8 @@ The official website of **Citizens Voices International (CVI)**, a nonprofit in 
 
 **Live site:** https://cvi-nu.vercel.app
 
+![Citizens Voices International home page](docs/screenshots/cvi.png)
+
 ## Pages
 
 Home · About · Programmes · Impact · Governance · Team · Get Involved · Contact
