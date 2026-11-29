@@ -15,6 +15,7 @@ import { PageHero } from "@/components/ui/PageHero";
 
 export const metadata = {
   title: "Get Involved",
+  description: "Volunteer, partner or support Citizens Voices International and help young Nigerians take part in governance and development.",
 };
 
 const pathways = [

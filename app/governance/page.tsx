@@ -10,6 +10,7 @@ import { PageHero } from "@/components/ui/PageHero";
 
 export const metadata = {
   title: "Governance & Transparency",
+  description: "How Citizens Voices International is governed: our registration, board of trustees and commitment to accountability.",
 };
 
 export default function GovernancePage() {

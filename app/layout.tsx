@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Fraunces } from "next/font/google";
 import "./globals.css";
 import { SiteFooter, SiteHeader } from "@/components/site-header";
 import { WhatsAppButton } from "@/components/whatsapp-button";
+import { siteUrl } from "@/lib/site-url";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,33 +21,41 @@ const fraunces = Fraunces({
   axes: ["opsz", "SOFT", "WONK"],
 });
 
+const description =
+  "Citizens Voices International empowers citizens and young people for inclusive governance in Nigeria's Middle Belt.";
+
+// The share image comes from app/opengraph-image.tsx; Next.js adds it automatically.
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl()),
   title: {
     default: "Citizens Voices International | CVI",
     template: "%s | Citizens Voices International",
   },
-  description:
-    "Citizens Voices International empowers citizens and young people for inclusive governance in Nigeria's Middle Belt.",
+  description,
+  applicationName: "Citizens Voices International",
+  keywords: [
+    "Citizens Voices International",
+    "CVI",
+    "nonprofit",
+    "youth empowerment",
+    "inclusive governance",
+    "civic engagement",
+    "Makurdi",
+    "Benue State",
+    "Nigeria",
+    "Middle Belt",
+  ],
   openGraph: {
-    title: "Citizens Voices International | CVI",
-    description:
-      "Citizens Voices International empowers citizens and young people for inclusive governance in Nigeria's Middle Belt.",
     type: "website",
-    images: [
-      {
-        url: "/logo.jpeg",
-        width: 64,
-        height: 64,
-        alt: "Citizens Voices International logo",
-      },
-    ],
+    siteName: "Citizens Voices International",
+    locale: "en_NG",
+    title: "Citizens Voices International | CVI",
+    description,
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Citizens Voices International | CVI",
-    description:
-      "Citizens Voices International empowers citizens and young people for inclusive governance in Nigeria's Middle Belt.",
-    images: ["/logo.jpeg"],
+    description,
   },
 };
 

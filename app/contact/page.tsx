@@ -13,6 +13,7 @@ import { PageHero } from "@/components/ui/PageHero";
 
 export const metadata = {
   title: "Contact",
+  description: "Get in touch with Citizens Voices International in Makurdi, Benue State, about partnerships, volunteering or our programmes.",
 };
 
 export default function ContactPage() {

@@ -3,7 +3,10 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SectionBackdrop } from "@/components/ui/SectionBackdrop";
 import { people, soyipfTeam, stats } from "@/lib/content";
 
-export const metadata = { title: "Our Team" };
+export const metadata = {
+  title: "Our Team",
+  description: "Meet the board of trustees and staff behind Citizens Voices International.",
+};
 
 export default function TeamPage() {
   const groups = ["Board of Trustees", "Key Staff"] as const;
