@@ -2,7 +2,7 @@
 
 The official website of **Citizens Voices International (CVI)**, a nonprofit in Makurdi, Benue State, Nigeria. CVI helps young people get skills, opportunities and a voice in governance.
 
-**Live site:** https://cvi-sandy.vercel.app
+**Live site:** https://cvi-nu.vercel.app
 
 ## Pages
 
